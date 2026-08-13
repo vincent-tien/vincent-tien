@@ -4,7 +4,7 @@
 
 ### Senior Backend Engineer — Go · PHP · LLMs in production
 
-*13+ years building backend systems that stay fast and correct under pressure.*
+*10+ years building backend systems that stay fast and correct under pressure.*
 
 [![Website](https://img.shields.io/badge/tiendinh.dev-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tiendinh.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tien-dinh-dev)
@@ -94,24 +94,6 @@ func Vincent() Engineer {
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=vincent-tien&theme=github-compact&hide_border=true&area=true" alt="Contribution activity" />
 
 </div>
-
-<!--
-  ═══ STATS CARDS (bật lại sau khi self-host — 10 phút, fix vĩnh viễn) ═══
-  Public instance github-readme-stats.vercel.app bị cạn quota thường trực.
-  Cách self-host chính chủ:
-    1. Fork: https://github.com/anuraghazra/github-readme-stats
-    2. Bấm nút "Deploy to Vercel" trong README của repo đó (tài khoản Vercel free)
-    3. Tạo GitHub PAT (Settings > Developer settings > Tokens, chỉ cần scope public repo)
-    4. Trên Vercel: Settings > Environment Variables > thêm PAT_1 = token vừa tạo
-    5. Thay YOUR-DOMAIN bên dưới bằng domain Vercel của bạn rồi bỏ comment block này
-
-<img src="https://YOUR-DOMAIN.vercel.app/api?username=vincent-tien&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
-<img src="https://YOUR-DOMAIN.vercel.app/api/top-langs/?username=vincent-tien&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165" alt="Top languages" />
-
-  Gợi ý: bật lại badge Followers/Stars (shields.io) khi con số > 0:
-[![Followers](https://img.shields.io/github/followers/vincent-tien?style=for-the-badge&logo=github&labelColor=0d1117&color=1f6feb)](https://github.com/vincent-tien?tab=followers)
-[![Stars](https://img.shields.io/github/stars/vincent-tien?style=for-the-badge&logo=github&labelColor=0d1117&color=1f6feb)](https://github.com/vincent-tien?tab=repositories)
--->
 
 
 ## 🤝 Beyond code
