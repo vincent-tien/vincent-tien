@@ -1,92 +1,127 @@
 <div align="center">
 
-# Tien Dinh
+# Hi, I'm Tien (Vincent) 👋
 
-### Senior Backend Engineer
+### Senior Backend Engineer — Go · PHP · LLMs in production
 
-**Building reliable production systems with Go, distributed systems, and AI automation.**
+*13+ years building backend systems that stay fast and correct under pressure.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-tiendinh.dev-111827?style=flat-square\&logo=googlechrome\&logoColor=white)](https://tiendinh.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tien--dinh--dev-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/tien-dinh-dev)
+[![Website](https://img.shields.io/badge/tiendinh.dev-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tiendinh.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tien-dinh-dev)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dinhdangtien@gmail.com)
 
 </div>
 
 ---
 
-## About
-
-I'm a **Senior Backend Engineer with 10+ years of experience** building production systems across AI automation, mobility, travel, and consumer platforms.
-
-My recent work focuses on **Go, PostgreSQL, asynchronous processing, distributed systems, and production observability**, backed by deep experience with **PHP, Symfony, and Laravel**.
-
-I care about software that is **correct under concurrency, observable in production, resilient to failure, and maintainable as systems grow**.
-
-## What I Work On
-
-* **Backend architecture** — modular systems, DDD, clean boundaries, pragmatic design
-* **Distributed & asynchronous systems** — queues, retries, idempotency, failure recovery
-* **Concurrency-safe workflows** — transactions, locking, consistency, race-condition prevention
-* **AI/LLM automation** — structured output, validation, retry/fallback workflows, token efficiency
-* **Performance & reliability** — SQL optimization, caching, observability, production troubleshooting
-* **Developer productivity** — CI/CD, testing, code review, maintainable engineering standards
-
-## Core Stack
-
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=google&logoColor=white" alt="gRPC" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony" />
-</p>
-
-## Selected Work
-
-### [`gokit`](https://github.com/vincent-tien/gokit)
-
-Reusable Go building blocks for production-oriented backend development.
-
-> Focus: clean APIs, database tooling, composability, and pragmatic infrastructure abstractions.
-
-### More Engineering Work
-
-Explore my repositories for Go backend experiments, reusable components, architecture patterns, and production-oriented tooling.
-
-## Engineering Principles
-
-```text
-Correctness > cleverness
-Explicit dependencies > hidden magic
-Measure before optimizing
-Design for failure, not just the happy path
-Small interfaces, clear ownership, boring production systems
-```
-
-## Current Focus
-
 ```go
-var focus = []string{
-    "Go backend engineering",
-    "Distributed systems",
-    "AI / LLM automation",
-    "PostgreSQL & performance",
-    "Reliability & observability",
-    "Cloud-native delivery",
+package main
+
+type Engineer struct {
+	Role       string
+	Now        string
+	Before     string
+	CaresAbout []string
+}
+
+func Vincent() Engineer {
+	return Engineer{
+		Role:   "Senior Backend Engineer",
+		Now:    "Building an AI content automation platform in Go",
+		Before: "7 years shipping European consumer platforms in PHP",
+		CaresAbout: []string{
+			"concurrency-safe design",
+			"clean architecture (DDD, modular monolith)",
+			"systems that survive production",
+		},
+	}
 }
 ```
 
-## Connect
+## 🔭 What I'm working on
 
-* Portfolio: **[tiendinh.dev](https://tiendinh.dev)**
-* LinkedIn: **[linkedin.com/in/tien-dinh-dev](https://www.linkedin.com/in/tien-dinh-dev)**
+- **AI content automation platform** — Go services orchestrating LLM providers with structured-output validation, retry handling, and provider fallback; REST + gRPC, deployed on Kubernetes with Terraform and GitHub Actions.
+- Writing about backend engineering at **[tiendinh.dev](https://tiendinh.dev)**.
+
+## ⚡ Things I've shipped
+
+- 🚐 **Concurrency-safe booking** for a European campervan rental platform — transactions, locking, and time-range overlap validation made double-bookings impossible.
+- ⏱️ **65%+ faster** data-intensive pricing workflow through MySQL tuning, indexing, Redis caching, and legacy-code optimization.
+- 💳 **Payment integrations done right** — Stripe & Adyen with webhook signature verification, idempotent event handling, retries, and reconciliation.
+- 🔁 **Legacy modernization** — contributed to migrating a production platform from Symfony to Laravel without breaking the business.
+
+## 🛠️ Stack
+
+**Languages & Frameworks**
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=go,php,symfony,laravel,js&theme=dark" alt="Go, PHP, Symfony, Laravel, JavaScript" />
+  </a>
+  <br/>
+  <img src="https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=gin&logoColor=white" alt="Gin" />
+  <img src="https://img.shields.io/badge/GORM-00ADD8?style=flat-square&logo=go&logoColor=white" alt="GORM" />
+  <img src="https://img.shields.io/badge/sqlc-00ADD8?style=flat-square&logo=go&logoColor=white" alt="sqlc" />
+</p>
+
+**Data & Messaging**
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,elasticsearch,rabbitmq&theme=dark" alt="PostgreSQL, MySQL, Redis, Elasticsearch, RabbitMQ" />
+  </a>
+  <br/>
+  <img src="https://img.shields.io/badge/gRPC-4285F4?style=flat-square&logo=google&logoColor=white" alt="gRPC" />
+  <img src="https://img.shields.io/badge/REST-6DB33F?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST" />
+</p>
+
+**Infra & Delivery**
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,prometheus,grafana,linux,git&theme=dark" alt="Docker, Kubernetes, Terraform, GitHub Actions, Prometheus, Grafana, Linux, Git" />
+  </a>
+</p>
+
+**How I build:** Domain-Driven Design · Clean Architecture · Modular Monolith · Event-Driven · SOLID · AI-assisted development (Claude Code, Codex) held to the same code-review standards
+
+## 📊 GitHub
+
+<div align="center">
+
+[![Profile views](https://komarev.com/ghpvc/?username=vincent-tien&style=for-the-badge&color=1f6feb)](https://github.com/vincent-tien)
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vincent-tien&theme=github-compact&hide_border=true&area=true" alt="Contribution activity" />
+
+</div>
+
+<!--
+  ═══ STATS CARDS (bật lại sau khi self-host — 10 phút, fix vĩnh viễn) ═══
+  Public instance github-readme-stats.vercel.app bị cạn quota thường trực.
+  Cách self-host chính chủ:
+    1. Fork: https://github.com/anuraghazra/github-readme-stats
+    2. Bấm nút "Deploy to Vercel" trong README của repo đó (tài khoản Vercel free)
+    3. Tạo GitHub PAT (Settings > Developer settings > Tokens, chỉ cần scope public repo)
+    4. Trên Vercel: Settings > Environment Variables > thêm PAT_1 = token vừa tạo
+    5. Thay YOUR-DOMAIN bên dưới bằng domain Vercel của bạn rồi bỏ comment block này
+
+<img src="https://YOUR-DOMAIN.vercel.app/api?username=vincent-tien&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+<img src="https://YOUR-DOMAIN.vercel.app/api/top-langs/?username=vincent-tien&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165" alt="Top languages" />
+
+  Gợi ý: bật lại badge Followers/Stars (shields.io) khi con số > 0:
+[![Followers](https://img.shields.io/github/followers/vincent-tien?style=for-the-badge&logo=github&labelColor=0d1117&color=1f6feb)](https://github.com/vincent-tien?tab=followers)
+[![Stars](https://img.shields.io/github/stars/vincent-tien?style=for-the-badge&logo=github&labelColor=0d1117&color=1f6feb)](https://github.com/vincent-tien?tab=repositories)
+-->
+
+
+## 🤝 Beyond code
+
+Mentoring junior engineers through system-design and code reviews · Agile/Scrum with distributed international teams · Always up for a conversation about Go, backend architecture, or putting LLMs into production.
 
 ---
 
 <div align="center">
-  <sub>Build systems that are simple to reason about, hard to break, and easy to evolve.</sub>
+
+*"I build backend systems that stay fast and correct under pressure."*
+
 </div>
